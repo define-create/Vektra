@@ -1,2 +1,0 @@
-# vectra
-Vektra Studio
