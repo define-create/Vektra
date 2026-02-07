@@ -239,37 +239,6 @@ Even if multiple segments exceed thresholds:
 No browsing.
 No exploration.
 
----
-
-## Thresholds by Screen (tight mapping)
-
-### Daily Executive Snapshot
-
-* Must pass **all three gates**
-* Usually 1 insight, max 2
-
-### Journey Canvas
-
-* Visual emphasis only for steps passing Gate 1 + 2
-* No callouts for marginal steps
-
-### Step Deep Dive
-
-* Can show Gate-1-only changes **only after user intent**
-* Still framed cautiously
-
-### Scenario Simulator
-
-* Only available if Gate 3 passed
-* No simulation for marginal issues
-
-### Decision Summary
-
-* Only Gate-cleared insights appear
-* No speculative items
-
----
-
 ## Language rules tied to thresholds
 
 Atlas language must reflect threshold strength:
