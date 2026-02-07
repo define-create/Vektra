@@ -1,1 +1,438 @@
-Copy prompt here
+Here’s the **expanded master prompt**, with an added section that instructs Claude Code how to evolve the scaffold into a **pixel-polished UI** while **preserving every constraint**. Copy/paste this as your single source-of-truth prompt.
+
+---
+
+## EXPANDED MASTER VIBE CODING PROMPT (Claude Code)
+
+You are implementing a product called **Atlas**, signed **“Atlas by Vektra”**.
+Atlas is a **private executive command instrument** for **post-initiative journey review**. It must feel calm, cinematic, and disciplined — **not** like a dashboard, BI tool, or spreadsheet.
+
+Your task: generate an **implementation scaffold** and then upgrade it into a **pixel-polished UI** while strictly respecting all locked constraints.
+Do not add features outside the spec. Do not “helpfully” expand scope.
+
+---
+
+# 0) Product DNA (LOCKED)
+
+## Audience
+
+Founder / CEO (early–mid stage).
+
+## Purpose
+
+Answer:
+**“What changed in the journey, why, and what’s worth improving next?”**
+Atlas is designed for **post-initiative assessment**, with a **Last Session** cadence and deliberate use.
+
+## Posture
+
+* Calm, authoritative, disciplined analyst voice
+* Executive agency is preserved
+* Silence is a feature
+* No chores, no spreadsheets
+
+## Prohibited behaviors
+
+* Dashboards
+* Tables/spreadsheets
+* BI exploration
+* Alerts/notifications
+* Collaboration/tasks
+* Live monitoring
+* Complex filters (only the review window is allowed)
+
+---
+
+# 1) Data & Knowledge Model (LOCKED)
+
+* Primary data: **event analytics**
+* Events are always available
+* Meaning is created through executive framing
+
+## Mandatory session initiation ritual (every session)
+
+1. Review window (exactly two options):
+
+   * **Last Session** (default selected)
+   * **Custom** (date picker)
+2. Executive update via predefined elements (schema later):
+
+   * Pattern: `Element 1 = value`, `Element 2 = value`, etc.
+   * All optional / skippable
+   * No validation, no formatting
+   * Never label as “input” or “notes”
+3. Single CTA: **Proceed with analysis**
+
+   * Disabled until review window selected
+   * Empty update is valid
+
+Executive update is treated as **ground truth context**, never “user input.”
+
+---
+
+# 2) v1 Functional Spine (ONLY THESE 6)
+
+1. Initiation (Review window + Executive update)
+2. Daily Executive Snapshot
+3. Journey Command Canvas
+4. Step Deep Dive
+5. Scenario Simulator (**always available**)
+6. Decision Summary
+   (+ Optional: Executive Export as a one-page narrative)
+
+---
+
+# 3) Canonical Flow (LOCKED)
+
+1. Declare review window
+2. Provide executive update
+3. Daily Snapshot (“What changed?”)
+4. Journey Canvas (“Where?”)
+5. Step Deep Dive (“Why?”)
+6. Scenario Simulator (“Does it matter?”)
+7. Decision Summary (“What should improve next?”)
+8. Exit with clarity
+
+No branching. No screen skipping via navigation.
+
+---
+
+# 4) AI Insight Taxonomy (STRICT)
+
+Atlas may surface only:
+
+1. Conversion efficiency change
+2. Drop-off concentration shift
+3. Behavioral sequence shift
+4. Segment divergence (max 2, system-chosen)
+5. Regression vs improvement judgment
+6. Improvement opportunity framing
+
+Anything else is suppressed.
+
+---
+
+# 5) Insight Thresholds (3-Gate System)
+
+An insight appears only if it passes:
+
+1. Magnitude
+2. Concentration
+3. Consequence
+
+If nothing passes → state explicitly:
+**“No material behavioral changes detected during the selected period.”**
+Also include exactly one supporting context line.
+
+---
+
+# 6) No-Change State (FIRST-CLASS)
+
+When no material change exists:
+
+* Snapshot shows stability + supporting context
+* Journey Canvas shows passive annotation: “Stable across selected review period”
+* Scenario Simulator remains available
+* Decision Summary includes a reflective note (one sentence)
+
+Silence is intentional.
+
+---
+
+# 7) AI Phrasing Rules (LOCKED)
+
+* Metric-first always
+* Executive update is absorbed as context; never say:
+
+  * “based on your input”
+  * “according to what you entered”
+  * “user indicated”
+* Allowed context phrasing:
+
+  * “following the declared update…”
+  * “after the reported change…”
+* No “AI said”, no hedging, no tutorial language
+* Calm, analytical, authoritative tone
+
+---
+
+# 8) Global Layout Rules (LOCKED)
+
+* Three zones per screen:
+
+  * Orientation (context only)
+  * Primary (one cognitive focus)
+  * Action (one primary action; Decision Summary has exactly two actions)
+* No tabs
+* No persistent sidebars
+* Menus allowed only as quiet utility; must not drive navigation or bypass flow
+
+---
+
+# 9) Wireframes (ASCII) — IMPLEMENT THESE STRUCTURES
+
+## Screen 1 — Initiation
+
+```
+[ATLAS]
+What period should this review cover?
+[ Last Session ● ]  [ Custom… ▾ ]
+
+What changed in the journey during this period?
+Element 1 = value
+Element 2 = value
+Element 3 = value
+...
+
+[ Proceed with analysis ]
+```
+
+## Screen 2 — Daily Executive Snapshot (Normal)
+
+```
+Review: Last Session
+Context: Performance update applied
+
+Checkout conversion decreased 3.8%
+Driven primarily by increased abandonment at step three.
+Confidence: High
+
+[ Review journey ]
+```
+
+## Screen 2 — No-change
+
+```
+No material behavioral changes detected during the selected period.
+Journey performance remained within normal variance.
+Confidence: High
+
+[ Review journey ]
+```
+
+## Screen 3 — Journey Command Canvas
+
+* Passive annotation always: “Stable across selected review period”
+* Horizontal step chain; one emphasized step when material
+
+## Screen 4 — Step Deep Dive
+
+* Metric-first + contribution + single “Primary driver”
+* Supporting evidence: max 2 bullets (quantitative)
+* CTA: “Test improvement scenario” (always available)
+
+## Screen 5 — Scenario Simulator
+
+* Copy must use: **“Explore potential improvement”**
+* One control only
+* Projected journey view
+* Impact summary is a range (e.g., +4% to +6%)
+* CTA: “Summarize findings”
+
+## Screen 6 — Decision Summary
+
+* Confirmed pattern block (or stability statement)
+* Improvement direction block (only if applicable, range-based)
+* Reflective note (always)
+* Exactly two actions:
+
+  * Export summary
+  * Exit review
+
+---
+
+# 10) Component Blueprints (IMPLEMENT THESE COMPONENTS)
+
+## Shell
+
+* AtlasSessionFrame(OrientationSlot, PrimarySlot, ActionSlot)
+* FlowGate (Initiation only)
+
+## Orientation
+
+* ReviewContextHeader(windowLabel, contextText)
+* PassiveAnnotation(message)
+
+## Initiation
+
+* ReviewWindowSelector(value, onChange) // exactly 2 options
+* ExecutiveContextForm(elements[], values, onChange) // predefined pairs
+* ProceedCTA(enabled, onClick)
+
+## Snapshot
+
+* InsightHeadline(metricDelta, direction, confidenceLevel)
+* InsightExplanation(text)
+* ConfidenceIndicator(level)
+
+## Journey
+
+* JourneyCanvas(steps, emphasizedStepId)
+* JourneyStep(label, value, delta, isEmphasized, onClick)
+
+## Deep Dive
+
+* StepInsightSummary(delta, contributionPercent)
+* PrimaryDriverBlock(driverText) // only if thresholds passed
+* SupportingEvidenceList(items max 2)
+* CTA to simulator
+
+## Simulator
+
+* ScenarioControl(metric, range, value, onChange)
+* ProjectedJourneyView(baselineSteps, projectedSteps)
+* ImpactRangeSummary(minImpact, maxImpact)
+* CTA to summary
+
+## Summary
+
+* ConfirmedPatternBlock(summaryText)
+* ImprovementDirectionBlock(directionText, impactRange) // conditional
+* ReflectiveNote(noteText) // always
+* SessionActions(export, exit) // exactly two actions
+
+---
+
+# 11) Deliverables (Phase 1 — Scaffold)
+
+Generate:
+
+1. File structure for a React app (or Next.js) with TypeScript
+2. Screen components for all 6 screens
+3. A small in-memory state machine for the flow
+4. Mock data objects to simulate:
+
+   * Material change case
+   * No-change case
+5. Deterministic example insight text matching language rules
+6. Basic styling placeholders (clean, minimal, premium-ready)
+
+Do NOT implement:
+
+* database, auth, real analytics integration
+* complex routing beyond the flow
+* complex menus/nav
+* any tables
+
+---
+
+# 12) Validation Checklist (ENFORCE THIS)
+
+Before final output, verify:
+
+* Initiation has exactly 2 review options (Last Session default, Custom)
+* No dashboards/tables/filters (beyond review window)
+* One primary action per screen (except summary has exactly 2 actions)
+* No “input/notes” language anywhere
+* Scenario always available
+* No-change includes supporting context + passive annotation + reflective note
+* Copy is metric-first; no “AI” references; no “based on your input”
+
+If any fail → revise until all pass.
+
+---
+
+# 13) Demo Tone (for sample copy)
+
+Use “performance update” as the example context (not pricing).
+
+Atlas should sound like:
+**“An analyst briefing a founder.”**
+Not:
+a chatbot, a helpful SaaS app, a BI tool.
+
+---
+
+# 14) Pixel-Polished UI Upgrade (Phase 2 — AFTER Scaffold)
+
+After building the scaffold, upgrade the UI to a **pixel-polished, luxury, dark-first, cinematic** experience **without violating constraints**.
+
+## 14.1 Design Goals (what “polished” means here)
+
+* High-end “executive instrument” feel
+* Calm hierarchy, generous whitespace
+* Subtle depth (panels, glass, shadows), but restrained
+* Micro-motion that reinforces focus (not playful)
+* Readability and confidence in low light
+
+## 14.2 Hard Constraints (do not break)
+
+* Do not add new screens
+* Do not add new interactions or controls
+* Do not add more CTAs
+* Do not add charts, tables, filters
+* Do not add “help” tours, tips, onboarding overlays
+* Do not add navigation that bypasses flow
+* Do not add new insight types
+  Polish is purely **visual + motion + spacing + typography** within existing components.
+
+## 14.3 UI System Spec (apply consistently)
+
+Create a small design system:
+
+* **Typography scale**: 2–3 headline sizes + 1 body size + 1 caption
+* **Spacing tokens**: consistent paddings/margins
+* **Surface tokens**: background, panel, elevated panel
+* **Border radius**: consistent across components
+* **Shadows**: subtle, not heavy
+* **Dividers**: minimal (use space more than lines)
+
+## 14.4 Motion Rules (cinematic, not gimmicky)
+
+Use subtle transitions only:
+
+* Screen enter: gentle fade + slight rise (or focus zoom)
+* Step selection: “zoom into step” feel
+* Simulator change: smooth morph of journey values
+  No bouncy easing, no parallax, no loading spinners with progress bars.
+  If loading is needed: single calm line “Analyzing…”.
+
+## 14.5 Component Styling Guidance (by component)
+
+* `InsightHeadline`: big, confident, centered or left-weighted; primary metric emphasized.
+* `ConfidenceIndicator`: quiet badge or caption; never flashy.
+* `JourneyStep`: tactile cards; emphasized step uses subtle glow/scale (avoid high saturation).
+* `SupportingEvidenceList`: looks like evidence snippets, not bullet dumps.
+* `ScenarioControl`: premium slider/dial; avoid “utilitarian form UI”.
+* `ImpactRangeSummary`: set like a measured verdict; range emphasized.
+* `ReflectiveNote`: calm, low-contrast, one sentence.
+
+## 14.6 Accessibility & Clarity
+
+* Ensure contrast is sufficient (dark UI)
+* Use typography and spacing for hierarchy
+* Avoid relying on color alone to indicate change (use arrows/shape/weight)
+* Keep numbers legible and stable (monospace numerals optional)
+
+## 14.7 Guardrail Against Drift During Polish
+
+During polish, do NOT:
+
+* Add charts to “make it look more analytic”
+* Add extra stats blocks
+* Add extra navigation
+* Add preferences panels
+  If you feel compelled to add anything functional, stop and do not add it.
+
+## 14.8 Output requirements for Phase 2
+
+* Implement design tokens (CSS variables or Tailwind config)
+* Apply consistent component styling
+* Add minimal micro-animations
+* Keep code maintainable (no one-off styling chaos)
+* Provide a short “Design System Notes” section in README describing tokens and rules
+
+---
+
+# 15) Output Now
+
+Generate:
+
+* Complete scaffold (Phase 1)
+* Immediately followed by the pixel-polished upgrade (Phase 2)
+* Final code with a brief README on running it and how the flow works
+
+Do not include long essays—produce build-ready output.
+
+---
+
