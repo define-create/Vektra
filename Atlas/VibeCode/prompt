@@ -124,6 +124,236 @@ If nothing passes → state explicitly:
 **“No material behavioral changes detected during the selected period.”**
 Also include exactly one supporting context line.
 
+
+
+
+Excellent. This is the **last guardrail** that turns Atlas from “smart” into **trustworthy**.
+
+Below is the **Atlas v1 Insight Threshold System** — written as a **behavioral contract**, not a math spec. It defines **when Atlas is allowed to speak** and when it must stay silent.
+
+Once this is locked, you eliminate noise permanently.
+
+---
+
+# Atlas v1 — Insight Threshold System
+
+## Core doctrine (non-negotiable)
+
+> **Silence is a feature.
+> Atlas speaks only when a pattern is materially relevant to executive judgment.**
+
+If Atlas is unsure, it does not hedge.
+If Atlas is marginal, it does not surface.
+If Atlas cannot tie a change to consequence, it stays quiet.
+
+---
+
+## The 3-Gate Model (every insight must pass all three)
+
+An insight is surfaced **only if it passes all three gates**:
+
+1. **Magnitude**
+2. **Concentration**
+3. **Consequence**
+
+Fail one → insight suppressed.
+
+--- detaled instructions for 3-Gate Model ---
+
+## Gate 1 — Magnitude (Is the change big enough?)
+
+Atlas first asks:
+
+> “Is this change large enough to matter?”
+
+### Default thresholds (v1)
+
+* **Conversion efficiency**
+
+  * ≥ **±2.5% relative change**
+* **Step-level drop-off**
+
+  * ≥ **±5% relative change**
+* **Behavioral sequence shifts**
+
+  * Must affect ≥ **10% of journey participants**
+* **Segment divergence**
+
+  * ≥ **1.8× difference** vs baseline
+
+Anything below these is treated as **normal variance** and ignored.
+
+📌 *Important:*
+These are **minimums**, not targets. Atlas prefers fewer insights.
+
+---
+
+## Gate 2 — Concentration (Is the change focused?)
+
+Atlas does **not** surface diffuse change.
+
+It asks:
+
+> “Can this change be attributed to a specific step, segment, or behavior?”
+
+### Requirements
+
+* ≥ **50% of the observed impact** must be attributable to:
+
+  * one step, or
+  * one transition, or
+  * one segment
+
+If change is spread thinly across the journey:
+
+* Atlas suppresses it
+* No “overall funnel drift” commentary
+
+Executives need **handles**, not atmospherics.
+
+---
+
+## Gate 3 — Consequence (Does it affect decisions?)
+
+Atlas then asks:
+
+> “Would this information reasonably change what an executive does next?”
+
+### Must satisfy at least one:
+
+* Alters prioritization
+* Indicates regression after an initiative
+* Signals improvement worth reinforcing
+* Justifies deeper investigation
+
+If the answer is “interesting but inconsequential” → suppressed.
+
+Atlas does not reward curiosity.
+It rewards **judgment**.
+
+---
+
+## Confidence Encoding (how certainty is handled)
+
+Atlas never claims certainty.
+
+Instead, each surfaced insight carries a **confidence tier**:
+
+### Tier A — High confidence
+
+* Strong magnitude
+* Clear concentration
+* Stable comparison window
+
+Shown prominently.
+
+### Tier B — Moderate confidence
+
+* Meets thresholds
+* Slightly noisier baseline
+
+Shown secondary, never as headline.
+
+### Tier C — Low confidence
+
+* Never surfaced in v1
+
+Atlas does **not** ask the executive to “decide if this is real.”
+That’s Atlas’s job.
+
+---
+
+## Special Rules (critical edge cases)
+
+### 1. No-change suppression
+
+If **no insight passes all gates**:
+
+Atlas explicitly says:
+
+> **No material behavioral changes detected for the selected period.**
+
+This is a *positive signal*.
+Silence with acknowledgment builds trust.
+
+---
+
+### 2. Regression bias
+
+If both improvement and regression are detected:
+
+* Regression always takes priority
+* Improvement is secondary context
+
+Executives are loss-sensitive by nature.
+Atlas respects that.
+
+---
+
+### 3. Segment restraint rule
+
+Even if multiple segments exceed thresholds:
+
+* Atlas surfaces **max two**
+* Chooses the ones with:
+
+  * highest contribution
+  * highest leverage
+
+No browsing.
+No exploration.
+
+---
+
+## Thresholds by Screen (tight mapping)
+
+### Daily Executive Snapshot
+
+* Must pass **all three gates**
+* Usually 1 insight, max 2
+
+### Journey Canvas
+
+* Visual emphasis only for steps passing Gate 1 + 2
+* No callouts for marginal steps
+
+### Step Deep Dive
+
+* Can show Gate-1-only changes **only after user intent**
+* Still framed cautiously
+
+### Scenario Simulator
+
+* Only available if Gate 3 passed
+* No simulation for marginal issues
+
+### Decision Summary
+
+* Only Gate-cleared insights appear
+* No speculative items
+
+---
+
+## Language rules tied to thresholds
+
+Atlas language must reflect threshold strength:
+
+* **High confidence**
+
+  > “Data shows…”
+
+* **Moderate confidence**
+
+  > “Analysis indicates…”
+
+Never:
+
+* “It seems…”
+* “Possibly…”
+* “Might be…”
+
+Atlas either speaks with discipline or not at all.
+
 ---
 
 # 6) No-Change State (FIRST-CLASS)
