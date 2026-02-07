@@ -125,16 +125,6 @@ If nothing passes → state explicitly:
 Also include exactly one supporting context line.
 
 
-
-
-Excellent. This is the **last guardrail** that turns Atlas from “smart” into **trustworthy**.
-
-Below is the **Atlas v1 Insight Threshold System** — written as a **behavioral contract**, not a math spec. It defines **when Atlas is allowed to speak** and when it must stay silent.
-
-Once this is locked, you eliminate noise permanently.
-
----
-
 # Atlas v1 — Insight Threshold System
 
 ## Core doctrine (non-negotiable)
@@ -150,13 +140,11 @@ If Atlas cannot tie a change to consequence, it stays quiet.
 
 ## The 3-Gate Model (every insight must pass all three)
 
-An insight is surfaced **only if it passes all three gates**:
+An insight is surfaced **if it passes any two of the three gates**:
 
 1. **Magnitude**
 2. **Concentration**
 3. **Consequence**
-
-Fail one → insight suppressed.
 
 --- detaled instructions for 3-Gate Model ---
 
