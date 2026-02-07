@@ -1,0 +1,432 @@
+Below is a **comprehensive, handoff-ready export** of everything we have defined for **Vektra** and **Atlas by Vektra**.
+This is written as a **canonical product + brand document** that can be given to:
+
+* engineers
+* designers
+* investors
+* legal / incorporation partners
+* future team members
+
+It is explicit, non-marketing, and authoritative.
+You can treat this as **the source of truth**.
+
+---
+
+# Vektra & Atlas by Vektra
+
+## Canonical Brand, Product, and System Definition
+
+*(Handoff Document)*
+
+---
+
+## 1. Brand Architecture
+
+### Brand: **Vektra**
+
+**Role:** Quiet studio / maker mark
+**Function:** Parent brand, philosophy carrier, legal entity
+
+Vektra is a studio that builds **executive-grade intelligence instruments**.
+It is intentionally understated and precise.
+
+Vektra does **not**:
+
+* behave like a consumer brand
+* compete for attention
+* explain itself excessively
+
+Vektra exists to signal:
+
+* discipline
+* systems thinking
+* longevity
+* seriousness of craft
+
+Vektra appears primarily as:
+
+* a maker signature
+* a credibility anchor
+* a continuity layer across products
+
+---
+
+### Product: **Atlas**
+
+**Role:** Flagship product
+**Function:** Private executive intelligence instrument
+
+Atlas is the product users experience directly.
+It owns:
+
+* the UI
+* the emotional tone
+* the interaction model
+* the product story
+
+Atlas is designed to feel inevitable, calm, and authoritative.
+
+---
+
+### Lockup: **Atlas by Vektra**
+
+This lockup is intentional and canonical.
+
+* **Atlas** carries the functional and emotional weight
+* **by Vektra** provides credibility, continuity, and future scalability
+
+Over time:
+
+* users say “Atlas”
+* the ecosystem recognizes “by Vektra”
+
+---
+
+### Domain Strategy
+
+* **Primary domain:** `enteratlas.com`
+* Atlas is the point of entry
+* Vektra does not require a consumer-facing domain at this stage
+
+This separation:
+
+* avoids domain scarcity risk
+* preserves long-term brand flexibility
+* keeps the studio brand clean
+
+---
+
+## 2. Audience & Positioning
+
+### Primary Audience
+
+* Founder / CEO
+* Early to mid-stage
+* Responsible for outcomes, not outputs
+
+Atlas is **not** built for:
+
+* analysts
+* operators
+* growth hackers
+* data specialists
+
+It is built for people who:
+
+* make decisions
+* own consequences
+* value clarity over detail
+
+---
+
+### Product Posture
+
+**Private executive cockpit**
+
+Atlas behaves like:
+
+* a mission control center
+* a briefing room
+* a command instrument
+
+It never behaves like:
+
+* a SaaS dashboard
+* a reporting tool
+* a collaborative workspace
+
+---
+
+### Mode of Use
+
+**Strategic, post-initiative review**
+
+Atlas is opened:
+
+* after a release
+* after a performance update
+* after a campaign
+* after a system change
+
+It is not designed for:
+
+* constant monitoring
+* passive checking
+* background awareness
+
+---
+
+## 3. Tone & Experience
+
+### Voice & Tone
+
+**Disciplined analyst, metric-first**
+
+Characteristics:
+
+* calm
+* precise
+* confident
+* non-speculative
+
+Language rules:
+
+* metrics first, explanation second
+* no hedging (“might”, “possibly”)
+* no AI self-reference
+* no tutorial or coaching language
+
+Atlas speaks **only when it has something material to say**.
+
+---
+
+### Experience Design
+
+**Dark-first, cinematic, mission-control**
+
+Design intent:
+
+* low-light readability
+* focused attention
+* restrained motion
+* executive calm
+
+UI should feel:
+
+* deliberate
+* weighty
+* quiet
+* premium
+
+Not:
+
+* busy
+* playful
+* exploratory
+* dense
+
+---
+
+## 4. Data Model & Knowledge Framing
+
+### Primary Data Model
+
+* **Event analytics**
+* Events are assumed to always exist
+
+Atlas does **not** concern itself with:
+
+* data ingestion
+* pipelines
+* schemas
+* background sync
+
+Those are external concerns.
+
+---
+
+### Data Handoff Mechanism
+
+**Review-window declaration (knowledge framing)**
+
+Atlas does not auto-decide what data matters.
+
+Each session begins with **explicit executive intent**:
+
+1. **Review Window**
+
+   * Last Session (default)
+   * Custom (date picker)
+
+2. **Executive Update**
+
+   * Predefined elements (Element = value)
+   * All optional
+   * Skippable
+   * No validation
+   * No formatting
+   * Never referred to as “input” or “notes”
+
+The act of declaring the window **is the data handoff**.
+The executive’s framing creates meaning.
+
+---
+
+## 5. v1 Functional Spine (LOCKED)
+
+Atlas v1 consists of **exactly six capabilities**:
+
+1. Initiation (review window + executive update)
+2. Daily Executive Snapshot
+3. Journey Command Canvas
+4. Step Deep Dive
+5. Scenario Simulator (always available)
+6. Decision Summary
+
+No additional capabilities are permitted in v1.
+
+Explicitly excluded:
+
+* dashboards
+* tables
+* alerts
+* collaboration
+* tasks
+* live monitoring
+* filters (beyond review window)
+
+---
+
+## 6. Screen Contracts (LOCKED)
+
+Each screen has:
+
+* one primary cognitive focus
+* one primary action (Decision Summary has exactly two)
+* no secondary navigation paths
+
+### Screen List
+
+1. Initiation
+2. Daily Executive Snapshot
+3. Journey Command Canvas
+4. Step Deep Dive
+5. Scenario Simulator
+6. Decision Summary
+
+All screens obey:
+
+* Orientation Zone (context only)
+* Primary Zone (focus)
+* Action Zone (forward movement or closure)
+
+---
+
+## 7. Interaction Flows (LOCKED)
+
+Canonical flow (non-branching):
+
+1. Declare review window
+2. Provide executive update
+3. Daily Snapshot — *What changed?*
+4. Journey Canvas — *Where did it change?*
+5. Step Deep Dive — *Why did it change?*
+6. Scenario Simulator — *Does it materially matter?*
+7. Decision Summary — *What should improve next?*
+8. Exit
+
+No screen may be bypassed via navigation.
+
+---
+
+## 8. Insight Taxonomy (LOCKED)
+
+Atlas may surface insights **only** from this set:
+
+1. Conversion efficiency change
+2. Drop-off concentration shift
+3. Behavioral sequence shift
+4. Segment divergence (max two, system-chosen)
+5. Regression vs improvement judgment
+6. Improvement opportunity framing
+
+Anything else is suppressed.
+
+---
+
+## 9. Insight Thresholds (LOCKED)
+
+Atlas uses a **three-gate threshold model**:
+
+1. Magnitude
+2. Concentration
+3. Consequence
+
+If an insight fails any gate:
+
+* it is not shown
+* no partial surfacing
+* no “interesting trend” language
+
+---
+
+## 10. No-Change Behavior (LOCKED)
+
+When no insight passes thresholds:
+
+* Atlas explicitly states:
+  **“No material behavioral changes detected during the selected period.”**
+* Supporting context is provided (one line)
+* Journey Canvas shows passive annotation:
+  *“Stable across selected review period”*
+* Scenario Simulator remains available
+* Decision Summary includes a reflective note
+
+Silence is treated as **signal**, not failure.
+
+---
+
+## 11. Onboarding (LOCKED)
+
+### Onboarding Model
+
+**Mission briefing**
+
+Atlas onboarding:
+
+* frames the product as an instrument
+* explains posture and intent
+* does not teach features
+* does not overload the user
+
+The onboarding mission briefing script is:
+
+* fully defined
+* canonical
+* not to be rewritten without explicit decision
+
+---
+
+## 12. What This System Is Optimized For
+
+Atlas is optimized for:
+
+* executive clarity
+* disciplined review
+* trust in silence
+* calm decision-making
+
+It is deliberately **not optimized** for:
+
+* exploration
+* engagement metrics
+* retention loops
+* habitual use
+
+---
+
+## 13. Guiding Principle (Global)
+
+> **If it feels like a dashboard, it is wrong.**
+> **If it feels like a briefing, it is right.**
+
+This principle overrides all local decisions.
+
+---
+
+## 14. Status
+
+All of the above is:
+
+* defined
+* locked
+* internally consistent
+* safe to build against
+
+Changes require explicit architectural intent.
+
+---
+
+### End of Canonical Export
+
+
