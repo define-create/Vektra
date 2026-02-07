@@ -1,1 +1,206 @@
-ReadMe for Atlas by Vektra
+Below is a **high-level overview** you can use as a **README**, **mission statement**, or **internal north-star document**.
+It’s written to be clear, durable, and non-marketing—something engineers, designers, investors, and future teammates can all align around.
+
+---
+
+# Atlas by Vektra — Mission & Overview
+
+## What we are building
+
+**Atlas** is a **private executive intelligence instrument**.
+
+It is designed for moments *after* something meaningful has changed—
+a release shipped, a performance update went live, a campaign launched, a system was modified.
+
+Atlas helps an executive answer, calmly and decisively:
+
+* **What actually changed?**
+* **Where in the journey did it happen?**
+* **Why did it happen?**
+* **Does it materially matter?**
+* **What, if anything, should improve next?**
+
+Atlas is not a dashboard, a BI tool, or a spreadsheet.
+It is a **focused command instrument for post-initiative review**.
+
+---
+
+## Why we are doing this
+
+Modern analytics tools optimize for:
+
+* exploration
+* configuration
+* continuous monitoring
+* analyst workflows
+
+Executives do not want that.
+
+Executives want:
+
+* clarity, not volume
+* answers, not interfaces
+* judgment support, not delegation
+* confidence, not constant alerts
+
+Most tools fail because they:
+
+* surface too much
+* speak too often
+* confuse activity with insight
+* turn review into a chore
+
+Atlas exists to do the opposite.
+
+---
+
+## Our core philosophy
+
+### 1. Intent precedes analysis
+
+Atlas never assumes what matters.
+Every session begins with an explicit declaration of **intent**:
+
+* *What period are we reviewing?*
+* *What changed?*
+
+Without intent, there is no analysis.
+
+---
+
+### 2. Silence is a feature
+
+If nothing materially changed, Atlas says so—clearly and confidently.
+
+No filler.
+No “interesting trends.”
+No manufactured insights.
+
+Stability is treated as a valid outcome.
+
+---
+
+### 3. One answer at a time
+
+Atlas enforces cognitive restraint:
+
+* One primary insight
+* One emphasized journey step
+* One causal explanation
+* One improvement direction
+
+This is not a limitation.
+It is how trust is built.
+
+---
+
+### 4. Executives retain agency
+
+Atlas never tells the executive what to do.
+
+There are:
+
+* no tasks
+* no alerts
+* no “next steps”
+* no recommendations disguised as intelligence
+
+Atlas illuminates.
+The executive decides.
+
+---
+
+### 5. Exploration without optimization
+
+Atlas allows **scenario simulation**, but only to test **materiality**, not to optimize outcomes.
+
+It answers:
+
+> *“If this improves, does it actually matter?”*
+
+Not:
+
+> *“What should we do?”*
+
+---
+
+## What Atlas is (and is not)
+
+### Atlas **is**
+
+* A post-initiative review instrument
+* A disciplined analyst briefing a founder
+* Calm, deliberate, and authoritative
+* Designed for daily snapshots, used deliberately
+* Built for executives over operators
+
+### Atlas **is not**
+
+* A dashboard
+* A BI platform
+* A reporting tool
+* A chatty AI
+* A spreadsheet with a UI
+
+---
+
+## How Atlas works (v1)
+
+A single Atlas session follows a fixed, intentional flow:
+
+1. **Declare intent**
+   Choose the review window and state what changed.
+
+2. **Receive a briefing**
+   One clear answer to *what changed*.
+
+3. **See the system**
+   Where in the journey behavior shifted.
+
+4. **Understand why**
+   A single, defensible explanation—only if material.
+
+5. **Explore impact**
+   Test potential improvement as a range, not a promise.
+
+6. **Close with clarity**
+   What’s confirmed, what’s worth improving, what’s holding.
+
+7. **Exit**
+   No follow-ups. No pressure. Control returns to the executive.
+
+---
+
+## The role of Vektra
+
+**Vektra** is the studio behind Atlas.
+
+Vektra exists to build **executive-grade instruments**—tools that help leaders think, decide, and act with clarity.
+
+Atlas is the first of those instruments.
+
+> Atlas is the product.
+> Vektra is the philosophy.
+
+---
+
+## Our long-term aspiration
+
+In the next 2–3 years, Atlas aims to become:
+
+> **The executive’s default growth intelligence instrument**
+> — a private, trusted place to review change and decide direction.
+
+Not louder.
+Not bigger.
+Just clearer.
+
+---
+
+## Guiding principle (the line everything is judged against)
+
+> **If it feels like a dashboard, it’s wrong.**
+> **If it feels like a briefing, we’re on the right path.**
+
+---
+
