@@ -1,5 +1,5 @@
 # Product Architecture — Canonical Definition  
-## Atlas by Vektra • Vibe by Vektra
+## Examples: Atlas by Vektra • Vibe by Vektra
 
 **Status:** Locked reference  
 **Purpose:** Define product roles, boundaries, and differentiation  
@@ -21,16 +21,28 @@ This prevents product blur and long-term drift.
 
 ---
 
-## 2. Product: Atlas by Vektra
+## 2. Product (Application)
 
-### 2.1 Role
+### 2.1 Product Role
 
-**Atlas** is a **private executive intelligence instrument**.
+**Product** is a **private executive intelligence instrument** and **personal performance and improvement companion**. It is meant to be used as a private, deliberate “after-action review” instrument for a individuals to evaluate what happened to a product’s user journey/funnel after an initiative (e.g., competitive session, daily program, match, campaign, onboarding change), and to decide what to improve next.
 
 It exists for:
+- athletes
 - founders
 - CEOs
 - senior decision-makers
+- serious / professional pickleball players
+- athletes who treat their journey like a business
+
+Concretely, it’s for:
+- Post-initiative journey review on a “Last Session” cadence (not real-time monitoring).
+- Detecting material behavioral change in event analytics (conversion shifts, drop-off concentration, sequence changes, limited segment divergence).
+- Explaining where the change occurred (journey canvas), why it likely happened (step deep dive), and whether it matters (scenario simulator).
+- Producing a decision-ready summary (plus optional one-page narrative export) that preserves executive agency or top athlete focus.
+- track detailed assesments after the play
+- build habits that support longevity and continuous improvements
+- notice patterns between mindset, recovery, habits, and getting better
 
 Atlas answers:
 - What changed?
@@ -44,10 +56,12 @@ Atlas answers:
 
 - Strategic
 - Post-initiative
+- Reflective
 - Episodic
 - Deliberate
+- Long-term oriented
 
-Atlas is opened **after something has happened**, not continuously.
+It is used/opened **after something has happened**, and it aims to identify and track potential areas of improvement.
 
 ---
 
@@ -57,64 +71,25 @@ Atlas is opened **after something has happened**, not continuously.
 - Disciplined analyst
 - Metric-first
 - Calm authority
-
-Atlas never feels:
-- chatty
-- exploratory
-- operational
-- reactive
-
----
-
-## 3. Product: Vibe by Vektra
-
-### 3.1 Role
-
-**Vibe** is a **personal performance and recovery companion**.
-
-It exists for:
-- serious / professional pickleball players
-- athletes who treat their journey like a business
-
-Vibe helps players:
-- track how they feel after play
-- build habits that support longevity
-- notice patterns between mindset, recovery, habits, and play
-
----
-
-### 3.2 Mode & Cadence
-
-- Daily
-- Immediate post-session
-- Reflective
-- Long-term oriented
-
-Vibe is opened **right after play** and across days.
-
----
-
-### 3.3 Posture & Tone
-
 - Supportive performance mirror
 - Observant
 - Non-judgmental
 - Emotionally safe
 
-Vibe never:
-- coaches technique
-- judges performance
+Never feels:
+- chatty
 - pressures consistency
-- gamifies effort
+- operational
+- reactive
 
----
 
-## 4. Product Differentiation (Critical)
 
-| Dimension | Atlas | Vibe |
+## 3. Product Differentiation (Critical)
+
+| Dimension | Product 1 | Product 2 |
 |---------|------|------|
-| Primary user | Founder / CEO | Athlete-as-CEO |
-| Time position | After initiative | Immediately after play |
+| Primary user | Founder / CEO | Athlete-as-CEO | Amateur player |
+| Time position | After initiative | Immediately after session |
 | Cadence | Episodic | Daily |
 | Emotional tone | Analytical authority | Calm support |
 | Primary value | Strategic clarity | Pattern awareness |
@@ -124,7 +99,7 @@ Products must **never drift into each other’s territory**.
 
 ---
 
-## 5. Shared Principles Across Products
+## 4. Shared Principles Across Products
 
 All products by Vektra must:
 - respect the user’s agency
@@ -135,24 +110,22 @@ All products by Vektra must:
 
 ---
 
-## 6. Visual & Experiential Alignment
+## 5. Visual & Experiential Alignment
 
 ### Shared
 - Dark-first preference
 - Low visual noise
 - Focused attention
 - Premium restraint
-
-### Distinct
-- Atlas: command center / mission control
-- Vibe: recovery space / reflection zone
+- command center / mission control
+- recovery space / reflection zone
 
 Same discipline.  
-Different emotional temperature.
+Different Products (Applicaitons) could have different emotional temperatures.
 
 ---
 
-## 7. Product Governance
+## 6. Product Governance
 
 This document defines **product boundaries**.
 
