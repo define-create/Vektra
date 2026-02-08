@@ -70,6 +70,10 @@ Vektra functions as:
 
 In user-facing contexts, Vektra appears **only as a maker signature**, never as the hero.
 
+Default: Vektra is invisible
+Allowed escalation contexts (explicit list)
+Disallowed escalation contexts (UI, onboarding, marketing copy)
+
 ---
 
 ## 3. Naming System (Canonical)
@@ -143,6 +147,9 @@ All Vektra products must embody:
 - seriousness of intent
 - respect for the user
 - silence as a feature
+- no mandatory daily usage loops
+- no “you haven’t checked in” nudges
+- no urgency framing unless explicitly requested by the user
 
 Even when products differ in tone or cadence, this DNA must remain visible.
 

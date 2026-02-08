@@ -82,7 +82,48 @@ Never feels:
 - operational
 - reactive
 
+### 2.5 Primary Question Lock (Very Important)
 
+- Each product should have one immutable primary question it exists to answer.
+This product exists to answer:
+“Given what already happened, what meaningfully changed — and why does it matter?”
+
+
+### 2.6 Not a Coach / Not a Manager 
+
+The product does not:
+- Tell the user what to do next
+- Optimize behavior in real time
+- Prescribe actions or habits
+
+It may:
+- Surface patterns
+- Ask reflective questions
+- Offer optional interpretations clearly marked as such
+
+
+### 2.7 Time-Boundary Enforcement 
+
+The product should resist:
+- Real-time data ingestion
+- Live dashboards
+- Continuous monitoring metaphors
+
+Any near-real-time data must be:
+- Delayed
+- Aggregated
+- Framed as retrospective
+
+### 2.8 Output Finality Principle 
+
+Each session should converge toward:
+- A stable summary
+- A small set of durable insights
+- No endless refinement unless the user explicitly re-opens the episode
+
+
+
+---
 
 ## 3. Product Differentiation (Critical)
 
@@ -108,6 +149,17 @@ All products by Vektra must:
 - treat silence as a valid outcome
 - feel built for long-term use
 
+All Products veto checklist:
+A simple checklist that any new feature, prompt, or UX change must pass.
+
+Questions:
+- Does this feature increase noise?
+- Does this feature reduce user agency?
+- Does this feel calm when unused?
+If any answer is “yes,” the change is must be revisited then explicitly approved, rejected or redesigned.
+
+
+
 ---
 
 ## 5. Visual & Experiential Alignment
@@ -117,11 +169,11 @@ All products by Vektra must:
 - Low visual noise
 - Focused attention
 - Premium restraint
-- command center / mission control
-- recovery space / reflection zone
+- Command center / mission control feel
+- Recovery space / reflection zone
 
 Same discipline.  
-Different Products (Applicaitons) could have different emotional temperatures.
+Different Products (Applications) could have different emotional temperatures.
 
 ---
 
