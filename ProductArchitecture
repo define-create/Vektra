@@ -1,0 +1,175 @@
+# Product Architecture — Canonical Definition  
+## Atlas by Vektra • Vibe by Vektra
+
+**Status:** Locked reference  
+**Purpose:** Define product roles, boundaries, and differentiation  
+**Audience:** Product, design, engineering, strategy
+
+---
+
+## 1. Overview
+
+This document defines the **product architecture** within the Vektra ecosystem.
+
+It clarifies:
+- what each product is for
+- who it serves
+- how products differ
+- what boundaries must not be crossed
+
+This prevents product blur and long-term drift.
+
+---
+
+## 2. Product: Atlas by Vektra
+
+### 2.1 Role
+
+**Atlas** is a **private executive intelligence instrument**.
+
+It exists for:
+- founders
+- CEOs
+- senior decision-makers
+
+Atlas answers:
+- What changed?
+- Where did it change?
+- Why did it change?
+- What is worth improving next?
+
+---
+
+### 2.2 Mode & Cadence
+
+- Strategic
+- Post-initiative
+- Episodic
+- Deliberate
+
+Atlas is opened **after something has happened**, not continuously.
+
+---
+
+### 2.3 Posture & Tone
+
+- Private executive cockpit
+- Disciplined analyst
+- Metric-first
+- Calm authority
+
+Atlas never feels:
+- chatty
+- exploratory
+- operational
+- reactive
+
+---
+
+## 3. Product: Vibe by Vektra
+
+### 3.1 Role
+
+**Vibe** is a **personal performance and recovery companion**.
+
+It exists for:
+- serious / professional pickleball players
+- athletes who treat their journey like a business
+
+Vibe helps players:
+- track how they feel after play
+- build habits that support longevity
+- notice patterns between mindset, recovery, habits, and play
+
+---
+
+### 3.2 Mode & Cadence
+
+- Daily
+- Immediate post-session
+- Reflective
+- Long-term oriented
+
+Vibe is opened **right after play** and across days.
+
+---
+
+### 3.3 Posture & Tone
+
+- Supportive performance mirror
+- Observant
+- Non-judgmental
+- Emotionally safe
+
+Vibe never:
+- coaches technique
+- judges performance
+- pressures consistency
+- gamifies effort
+
+---
+
+## 4. Product Differentiation (Critical)
+
+| Dimension | Atlas | Vibe |
+|---------|------|------|
+| Primary user | Founder / CEO | Athlete-as-CEO |
+| Time position | After initiative | Immediately after play |
+| Cadence | Episodic | Daily |
+| Emotional tone | Analytical authority | Calm support |
+| Primary value | Strategic clarity | Pattern awareness |
+| Risk | Over-analysis | Judgment pressure |
+
+Products must **never drift into each other’s territory**.
+
+---
+
+## 5. Shared Principles Across Products
+
+All products by Vektra must:
+- respect the user’s agency
+- avoid noise
+- favor clarity over volume
+- treat silence as a valid outcome
+- feel built for long-term use
+
+---
+
+## 6. Visual & Experiential Alignment
+
+### Shared
+- Dark-first preference
+- Low visual noise
+- Focused attention
+- Premium restraint
+
+### Distinct
+- Atlas: command center / mission control
+- Vibe: recovery space / reflection zone
+
+Same discipline.  
+Different emotional temperature.
+
+---
+
+## 7. Product Governance
+
+This document defines **product boundaries**.
+
+Adding a new product requires:
+- a clearly defined role
+- a distinct time position
+- a unique primary question it answers
+
+Products must be **instruments**, not platforms.
+
+---
+
+## 8. Final Product Authority Principle
+
+> **If a product tries to do everything, it does nothing well.**  
+> **Each Vektra product must do one thing exceptionally calmly.**
+
+---
+
+**End of Product Architecture**
