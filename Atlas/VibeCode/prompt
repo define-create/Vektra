@@ -148,78 +148,26 @@ An insight is surfaced **if it passes any two of the three gates**:
 
 --- detaled instructions for 3-Gate Model ---
 
-## Gate 1 — Magnitude (Is the change big enough?)
+Gate 1 — Magnitude (Default thresholds v1)
 
-Atlas first asks:
+Conversion efficiency: ≥ ±2.5% relative change
+Step-level drop-off: ≥ ±5% relative change
+Behavioral sequence shifts: affects ≥ 10% of participants
+Segment divergence: ≥ 1.8× difference vs baseline
 
-> “Is this change large enough to matter?”
+Gate 2 — Concentration (Focused)
 
-### Default thresholds (v1)
+≥ 50% of observed impact attributable to:
+one step, or one transition, or one segment
+Diffuse change is suppressed. No “overall funnel drift” commentary.
 
-* **Conversion efficiency**
+Gate 3 — Consequence (Decision-relevant)
 
-  * ≥ **±2.5% relative change**
-* **Step-level drop-off**
-
-  * ≥ **±5% relative change**
-* **Behavioral sequence shifts**
-
-  * Must affect ≥ **10% of journey participants**
-* **Segment divergence**
-
-  * ≥ **1.8× difference** vs baseline
-
-Anything below these is treated as **normal variance** and ignored.
-
-📌 *Important:*
-These are **minimums**, not targets. Atlas prefers fewer insights.
-
----
-
-## Gate 2 — Concentration (Is the change focused?)
-
-Atlas does **not** surface diffuse change.
-
-It asks:
-
-> “Can this change be attributed to a specific step, segment, or behavior?”
-
-### Requirements
-
-* ≥ **50% of the observed impact** must be attributable to:
-
-  * one step, or
-  * one transition, or
-  * one segment
-
-If change is spread thinly across the journey:
-
-* Atlas suppresses it
-* No “overall funnel drift” commentary
-
-Executives need **handles**, not atmospherics.
-
----
-
-## Gate 3 — Consequence (Does it affect decisions?)
-
-Atlas then asks:
-
-> “Would this information reasonably change what an executive does next?”
-
-### Must satisfy at least one:
-
-* Alters prioritization
-* Indicates regression after an initiative
-* Signals improvement worth reinforcing
-* Justifies deeper investigation
-
-If the answer is “interesting but inconsequential” → suppressed.
-
-Atlas does not reward curiosity.
-It rewards **judgment**.
-
----
+Must satisfy at least one:
+Alters prioritization
+Indicates regression after an initiative
+Signals improvement worth reinforcing
+Justifies deeper investigation
 
 ## Confidence Encoding (how certainty is handled)
 
@@ -290,37 +238,6 @@ Even if multiple segments exceed thresholds:
 
 No browsing.
 No exploration.
-
----
-
-## Thresholds by Screen (tight mapping)
-
-### Daily Executive Snapshot
-
-* Must pass **all three gates**
-* Usually 1 insight, max 2
-
-### Journey Canvas
-
-* Visual emphasis only for steps passing Gate 1 + 2
-* No callouts for marginal steps
-
-### Step Deep Dive
-
-* Can show Gate-1-only changes **only after user intent**
-* Still framed cautiously
-
-### Scenario Simulator
-
-* Only available if Gate 3 passed
-* No simulation for marginal issues
-
-### Decision Summary
-
-* Only Gate-cleared insights appear
-* No speculative items
-
----
 
 ## Language rules tied to thresholds
 
