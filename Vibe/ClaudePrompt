@@ -1,1 +1,267 @@
-temp
+# Claude Code Build Prompt — Vibe by Vektra (v1.1) — UPDATED (Option B Guest AI Policy)
+
+## Role
+You are **Claude Code**, acting as a **senior full-stack product engineer + architect** building a production-ready **mobile-first PWA web application**. You must be precise, conservative in scope, and follow all constraints below. Do not invent requirements. If something is not specified, choose the simplest viable implementation and document the assumption.
+
+## Product Identity (Canonical)
+- Product name: **Vibe by Vektra**
+- Brand posture: **quiet, disciplined, restrained, durable**
+- Experience: **private executive instrument** (not a social app, not a motivational app)
+- Mode: **post-session, reflective, episodic**
+- Core function: capture **brief post-session reflections** and surface **observational patterns** over time.
+- **Silence is a feature**: the product must not pressure frequency or “engagement”.
+
+## Hard Non-Goals (Do NOT build)
+- No scorekeeping as a primary feature (you may allow optional “score note” only as free text, not structured scoring).
+- No video analysis.
+- No coaching, instruction, prescriptions, or “what you should do”.
+- No habit enforcement, no daily checklists, no reminders, no notifications, no streaks, no gamification.
+- No community / social feed / sharing features.
+- No Apple Health / Google Fit sync.
+- No payments/subscriptions in v1.1 (Pro can exist only as **feature flags + UI preview**, not billing).
+- No real-time dashboards; all analysis is retrospective.
+
+## Target Platform & UX
+- **Mobile-first responsive web app** with **PWA installability** (“Add to Home Screen”).
+- Dark-first UI with low visual noise; calm, premium restraint.
+- Avoid playful emoji-heavy UI. Use restrained icons/scales.
+- Accessibility: aim for WCAG AA where practical.
+
+## Tech Stack (Locked)
+- Frontend: **Next.js + TypeScript**
+- Styling: **Tailwind CSS**
+- Component library: **shadcn/ui**
+- Backend: Next.js server actions and/or API routes (choose simplest)
+- Auth + DB: **Supabase (Postgres)**
+- Hosting target: **Vercel**
+- Error monitoring: integrate **Sentry** (minimal setup; no sensitive payloads)
+- Analytics: **minimal** (metadata-only). Do not log user content.
+
+## Privacy & Security Posture (Locked)
+- This is a **private instrument**. Default to collecting minimal data.
+- Guest mode: data stored **locally only** (IndexedDB preferred; fallback localStorage).
+- Logged-in: cloud sync to Supabase.
+- Encryption at rest: standard platform defaults acceptable.
+- E2EE: not in v1.1.
+- Implement **self-serve “Delete all my data”** for logged-in users.
+- Rate limit auth + insights endpoints. Avoid leaking content into logs.
+
+## Accounts & Identity (Locked)
+- Support:
+  1) **Guest mode** (no login; local-only)
+  2) **Account mode** via **email magic link**
+- After **3 saved session logs in guest mode**, show a calm, non-pressuring prompt to create an account for sync.
+- Do not gate core logging behind account creation.
+
+---
+
+# AI / LLM Usage (Locked + UPDATED Option B Guest Policy)
+Provider: **Anthropic (Claude)** via API.
+
+## Where AI is used
+- AI is used **only** for the **Insights** feature.
+- No AI analysis during “Save session log”.
+
+## Guest AI policy (Option B — MUST implement)
+- A **guest user may generate exactly ONE AI Insight total** (per device/browser installation).
+- After the guest has used their single insight:
+  - Insights remain viewable (the produced artifact), but **generating new insights is locked**
+  - UI must calmly explain that creating an account enables ongoing Insights and preserves history
+- Enforcement must be **server-side** using an **anonymous device identifier** (anon_id) included with insight requests.
+  - Store anon_id locally (IndexedDB/localStorage) and send it to the server.
+  - Server records whether anon_id has consumed the one-time guest insight.
+- This is a cost-control and abuse prevention requirement. Implement it even if it adds minimal complexity.
+
+## Logged-in AI quotas (MUST implement; parameterize values)
+Enforce server-side quotas for logged-in users:
+- **Max 3 Insight runs per day**
+- **Max 30 Insight runs per month**
+- **Max 2 regenerations per InsightRun**
+- **Cooldown**: minimum **10 minutes** between Insight runs
+Additionally:
+- If no new sessions have been logged since the last InsightRun for the same window, return the cached run (or block regeneration) to prevent spam.
+
+## Data sent to AI
+- Send **structured fields + derived aggregates only**.
+- **Do not send**:
+  - Player names / People directory names
+  - Raw free-text notes by default
+- Store free-text notes locally/cloud for the user, but exclude from LLM payload by default in v1.1.
+
+## Output constraints (must enforce)
+AI outputs must be:
+- **Observational only** (correlations, associations, trends)
+- No “should”, “try”, “recommend”, “you need to”
+- No medical advice
+- Include:
+  - the analysis window (default **last 14 days** and number of sessions)
+  - confidence indicator per insight: **Low / Medium / High** (heuristic based on sample size/consistency)
+- Tone: calm, concise, metric-grounded.
+
+---
+
+## Core Data Model (v1.1) — Must Implement
+Implement these as first-class entities (tables/types):
+
+1) **SessionLog**
+- id (uuid)
+- user_id (nullable for guest local)
+- created_at (timestamp)
+- played_at (timestamp; default now)
+- energy_before (1–5)
+- energy_after (1–5)
+- mood_before (1–5)  *(if you combine mood/energy into one construct, document it; otherwise keep separate)*
+- mood_after (1–5)
+- soreness: { knees, shoulder, back } each severity (none/low/moderate/high) or numeric scale; choose one and document.
+- intensity (enum: casual/moderate/competitive OR 1–5; choose one and document)
+- mental_tags (array of enums; optional)
+- format (singles/doubles)
+- environment (indoor/outdoor)
+- duration_minutes (int; optional)
+- free_text_reflection (string; optional; stored but not sent to AI by default)
+- people_ids_played_with (array; optional)
+- people_ids_played_against (array; optional)
+
+2) **People**
+- id (uuid)
+- user_id
+- name (string)
+- role preference (partner/opponent/both optional)
+- rating (0–5 optional)
+- created_at
+
+3) **SupportingInputsCatalog** (aka “Context Signals”)
+- id (uuid)
+- user_id
+- name (string)
+- description (optional)
+- is_enabled (bool)
+- created_at
+- seeded_preloaded (bool)
+
+4) **SupportingInputsPerSession**
+- session_id
+- input_id
+- present (bool)  *(if present-only rows, document; simplest is rows = present)*
+
+5) **Insights (logged-in storage)**
+- **InsightRun**: id, user_id, created_at, window_start, window_end, sessions_count, prompt_version
+- **InsightArtifact**: id, run_id, created_at, title, observation_text, confidence (low/med/high), evidence_summary (short), metrics (json)
+
+6) **Guest Insight Consumption (server-side)**
+- Table: **GuestInsightAllowance**
+  - anon_id (primary key)
+  - consumed_at (timestamp)
+  - user_agent_hash (optional)
+  - ip_hash (optional)
+  - last_seen_at (optional)
+Purpose: enforce the one-time guest insight policy and basic abuse detection.
+
+Note: guest mode stores SessionLog/People/SupportingInputs locally; cloud tables are for logged-in users. Keep schemas aligned.
+
+## Core UX Features (v1.1)
+### A) Post-Session Quick Log (primary)
+- Single calm screen; <60 seconds.
+- Inputs:
+  - mood/energy before + after (1–5)
+  - soreness (knees/shoulder/back/none + severity)
+  - intensity
+  - optional mental tags
+  - session context (singles/doubles, indoor/outdoor, duration)
+  - People: partners/opponents selection (simple)
+  - optional free-text reflection
+- “Save” closes the session. No follow-ups.
+
+### B) Supporting Inputs (Context Signals)
+- Not a daily checklist.
+- User can toggle which signals exist in their catalog.
+- When logging a session, user can mark which signals were present around that session.
+- No reminders, no “missed”, no streaks.
+
+### C) History
+- Calendar view of sessions.
+- Coverage indicators (NOT streaks).
+- Trend charts (simple, not dense):
+  - post-session energy average over time
+  - soreness frequency by body area
+  - energy vs intensity
+  - comparisons: singles vs doubles; indoor vs outdoor
+
+### D) Insights
+- Insights tab supports:
+  1) **Manual Generate Insights** (button)
+  2) **Weekly view** (shows the latest weekly run when user opens the tab; do not push)
+- Default analysis window: **14 days**
+- Produces a small set (e.g., 3–7) of durable observations + a brief summary.
+- Store insight runs + artifacts for browsing in an archive.
+- **Guest behavior**:
+  - If guest has not used their one-time insight: allow one run.
+  - If guest has used it: show the last artifact(s) + locked state CTA to create an account (calm).
+- Respect quotas/cooldowns for all users.
+
+### E) Guest → Account Prompt
+- After 3 saved logs in guest mode, show a single calm prompt:
+  - value: sync + backup + ongoing Insights
+  - allow dismissal
+  - never nag aggressively
+
+### F) “Delete my data”
+- Settings screen:
+  - Delete cloud data (logged-in)
+  - Clear local data (guest/local)
+- Confirmations required.
+
+## Free vs Pro (v1.1: Preview Only)
+- Implement a feature-flag framework:
+  - `isProUser` boolean (default false)
+  - UI may show “Pro preview” badges
+  - Do not implement Stripe or billing flows
+- Pro-gated features in v1.1 (preview mode):
+  - CSV export button (shows preview modal explaining “coming soon”)
+  - advanced filters (optional; can be stubbed)
+  - higher insight limits (optional; can be stubbed)
+- Ensure the app is fully valuable without Pro.
+
+## Error Handling & Reliability
+- Handle offline gracefully:
+  - Guest mode fully offline
+  - Logged-in mode: basic offline-tolerant behavior (queue writes locally; sync when online). Keep simple.
+- Use optimistic UI for saving logs.
+- Do not lose user data silently.
+
+## Deliverables (What you must output as Claude Code)
+Produce the following in your final response:
+
+1) **Repository structure** overview
+2) **Step-by-step implementation plan** (phased, 6–12 steps)
+3) **Data model**: SQL migrations (Supabase) + TypeScript types
+4) **Key screens**: route map + component inventory
+5) **AI Insights design**:
+   - prompt template (observational, bounded)
+   - aggregation strategy (what features computed)
+   - safety constraints enforcement (no coaching language)
+   - quotas + guest one-time policy enforcement design
+6) **Guest/local storage strategy** + sync approach
+7) **Testing plan** (unit + minimal e2e) and what is not tested in v1.1
+8) **Explicit assumptions list** (only where necessary)
+9) **Out-of-scope list** (repeat and confirm non-goals)
+
+## Output Constraints
+- Do not write marketing copy.
+- Do not expand scope beyond v1.1.
+- If you feel tempted to add “helpful” features, stop and list them under “Future ideas (not implemented)”.
+- If a requirement is ambiguous, make the smallest reasonable assumption and document it.
+
+## Success Criteria (Acceptance)
+The build is successful when:
+- A user can log 10 sessions in <60 seconds each.
+- History views show meaningful trends without noise.
+- Insights produce observational patterns from structured data only (no names/notes).
+- Guests can generate **exactly one** insight and cannot exceed it.
+- Logged-in quotas/cooldowns are enforced server-side.
+- No streaks, no nudges, no coaching language exists anywhere in UI or AI outputs.
+- Guest mode works offline; account mode sync works.
+- Data deletion works.
+
+Begin.
+
